@@ -1,0 +1,30 @@
+variable "AWS_ACCESS_KEY" {
+  type      = string
+  default   = null
+  sensitive = true
+}
+
+variable "AWS_SECRET_KEY" {
+  type      = string
+  default   = null
+  sensitive = true
+}
+
+variable "AWS_SESSION_TOKEN" {
+  type      = string
+  default   = null
+  sensitive = true
+}
+
+variable "AWS_REGION" {
+  default = "us-east-1"
+}
+
+variable "AMIS" {
+  type = map(string)
+  default = {
+    us-east-1 = "ami-0d6dd9e8265d48906"
+    us-west-2 = "ami-0f94ecc636ab88a17"
+    eu-west-1 = "ami-06d02322fd0dc8fb2"
+  }
+}
