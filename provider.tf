@@ -4,6 +4,10 @@ terraform {
       source = "hashicorp/aws"
       version = "~> 6.0"
      }
+    docker = {
+      source = "kreuzwerker/docker"
+      version = "~> 4.2.0"
+     }
   }
 }
 
@@ -14,4 +18,7 @@ provider "aws" {
   region = var.AWS_REGION
 
 }
+
+provider "docker" {}
+
 
