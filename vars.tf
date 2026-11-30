@@ -24,8 +24,8 @@ variable "AMIS" {
   type = map(string)
   default = {
     eu-north-1 = "ami-083dedce92603a2ad"
-    us-east-1 = "ami-0d6dd9e8265d48906"
-    us-west-2 = "ami-0f94ecc636ab88a17"
-    eu-west-1 = "ami-06d02322fd0dc8fb2"
+    us-east-1  = "ami-0d6dd9e8265d48906"
+    us-west-2  = "ami-0f94ecc636ab88a17"
+    eu-west-1  = "ami-06d02322fd0dc8fb2"
   }
 }

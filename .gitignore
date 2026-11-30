@@ -1,0 +1,15 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# Private SSH keys
+*.pem
+id_rsa
+id_ed25519
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
