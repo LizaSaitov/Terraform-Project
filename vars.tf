@@ -29,3 +29,10 @@ variable "AMIS" {
     eu-west-1  = "ami-06d02322fd0dc8fb2"
   }
 }
+
+variable "allowed_ingress_cidrs" {
+  description = "IP addresses allowed to access the EC2 instance"
+  type        = list(string)
+
+}
+
