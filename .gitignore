@@ -7,9 +7,13 @@ crash.log
 
 # Private SSH keys
 *.pem
+*.key
 id_rsa
 id_ed25519
 
 # Sensitive variable files
 *.tfvars
 *.tfvars.json
+
+# Crash logs
+crash.log

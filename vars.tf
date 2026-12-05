@@ -19,7 +19,7 @@ variable "AWS_SESSION_TOKEN" {
 variable "AWS_REGION" {
   description = "AWS region where the infrastructure will be created"
   type        = string
-  default     = "us-east-1"
+  default     = "eu-north-1"
 }
 
 variable "AMIS" {
