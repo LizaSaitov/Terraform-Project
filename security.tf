@@ -13,8 +13,8 @@ resource "aws_security_group" "main" {
 
   ingress {
     description = "Python application"
-    from_port   = 5001
-    to_port     = 5001
+    from_port   = 8080
+    to_port     = 8080
     protocol    = "tcp"
     cidr_blocks = var.allowed_ingress_cidrs
   }
