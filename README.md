@@ -41,6 +41,8 @@ Terraform-Project/
 
 ## Note
 - AWS Region: us-east-1 (default region).
+- NEED to configure CIDRS RANGE!:
+"export TF_VAR_allowed_ingress_cidrs='["YOUR_IP_ADRESS/32"]'"
 
 ## Usage
 
