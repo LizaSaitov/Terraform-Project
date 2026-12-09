@@ -17,6 +17,9 @@ resource "aws_instance" "builder" {
     curl -SL https://github.com/docker/compose/releases/latest/download/docker-compose-linux-x86_64 \
     -o /usr/local/lib/docker/cli-plugins/docker-compose
     chmod +x /usr/local/lib/docker/cli-plugins/docker-compose 
+    curl -sfL https://get.k3s.io | sh -
+    systemctl enable k3s
+    systemctl start k3s
  EOF
 
   tags = {
